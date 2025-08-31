@@ -1,0 +1,19 @@
+.accordion-button { 
+    font-size: 1.1em;
+ }
+
+.accordion-body { 
+    padding-left: 20px;
+ }
+
+.success { 
+    color: green;
+ }
+
+.error { 
+    color: red;
+ }
+
+ .h1 {
+    margin-bottom: 100px;
+ }
